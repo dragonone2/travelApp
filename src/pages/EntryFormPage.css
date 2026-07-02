@@ -1,0 +1,128 @@
+.entry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: left;
+}
+
+.entry-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-weight: 600;
+  color: var(--text-h);
+  font-size: 14px;
+}
+
+.entry-form input[type='text'],
+.entry-form input[type='date'],
+.entry-form input[type='time'],
+.entry-form textarea {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-weight: 400;
+  color: var(--text-h);
+  background: var(--card-bg);
+  resize: vertical;
+}
+
+.entry-form input[type='file'] {
+  font-weight: 400;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.mood-picker-label {
+  flex: 1;
+}
+
+.mood-picker {
+  display: flex;
+  gap: 6px;
+}
+
+.mood-btn {
+  font-size: 20px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  cursor: pointer;
+}
+
+.mood-btn.active {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+}
+
+.cover-preview-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.cover-preview {
+  width: 140px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.timeline-editor {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+
+.timeline-editor-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.timeline-editor-header h2 {
+  font-size: 16px;
+}
+
+.timeline-editor-empty {
+  color: var(--text);
+  font-size: 14px;
+}
+
+.timeline-editor-item {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.timeline-editor-item-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.timeline-editor-item-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.timeline-editor-photo {
+  max-width: 200px;
+  border-radius: 8px;
+}
+
+.entry-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
